@@ -1,0 +1,33 @@
+{
+  "name": "@pipeworx/mcp-nbkr-kg",
+  "version": "0.1.0",
+  "description": "National Bank of the Kyrgyz Republic pack. Official Kyrgyz som (KGS) exchange rates from the National Bank of the Kyrgyz Republic.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./tools.json": "./tools.json",
+    "./package.json": "./package.json"
+  },
+  "bin": {
+    "mcp-nbkr-kg": "bin/cli.js"
+  },
+  "files": ["bin/", "lib/", "tools.json", "server.json"],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "pipeworx", "nbkr-kg"],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pipeworx-io/mcp-nbkr-kg.git"
+  },
+  "mcpName": "io.github.pipeworx-io/nbkr-kg",
+  "pipeworx": {
+    "mode": "gateway",
+    "slug": "nbkr-kg",
+    "gatewaySlug": "nbkr-kg",
+    "sourceHash": "v1-89920a13d23ebd655e0967d2fec13c835166f57a175cf89d14b00a5224d7a9b9",
+    "sourceCommit": "86ebfa7d6576364fa257a6f27da28e5772931c40"
+  }
+}

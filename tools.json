@@ -1,0 +1,16 @@
+[
+  {
+    "name": "nbkr_exchange_rates",
+    "description": "Official KGS exchange rates for the latest day published by the National Bank of the Kyrgyz Republic: som per nominal units of each currency (USD, EUR, CNY, KZT, RUB). Source: National Bank of the Kyrgyz Republic.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "currency": {
+          "type": "string",
+          "description": "Optional ISO code, e.g. \"USD\"."
+        }
+      },
+      "required": []
+    }
+  }
+]
